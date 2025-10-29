@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Black Mamba",
+    "habitat": "Afrika Sub-Sahara",
+    "diet": "Tikus dan burung",
+    "image": "https://wahananews.co/photo/berita/dir022022/mengenal-ular-black-mamba-pembunuh-sadis-dalam-waktu-cepat_1jnkdyNPhD.jpg"
+  },
+  {
+    "name": "King Cobra",
+    "habitat": "Asia Tenggara",
+    "diet": "Ular lain dan hewan kecil",
+    "image": "https://i.natgeofe.com/k/0e282fd6-0422-45df-a2b8-ac03f00d38ad/king-cobra-hood-crop.jpg"
+  },
+  {
+    "name": "Python Reticulatus",
+    "habitat": "Asia Selatan dan Tenggara",
+    "diet": "Mamalia besar dan burung",
+    "image": "https://bangkokherps.wordpress.com/wp-content/uploads/2011/04/original-2-1.jpg"
+  },
+  {
+    "name": "Viper Hijau",
+    "habitat": "Hutan tropis Asia",
+    "diet": "Katak dan burung kecil",
+    "image": "https://cdn.grid.id/crop/0x0:0x0/x/photo/2021/02/27/ular-ijo-2jpg-20210227035817.jpg"
+  }
+]
