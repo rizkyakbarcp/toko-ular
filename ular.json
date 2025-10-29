@@ -1,10 +1,19 @@
 [
   {
-    "name": "Black Mamba",
-    "habitat": "Afrika Sub-Sahara",
-    "diet": "Tikus dan burung",
-    "image": "https://wahananews.co/photo/berita/dir022022/mengenal-ular-black-mamba-pembunuh-sadis-dalam-waktu-cepat_1jnkdyNPhD.jpg"
-  },
+    "nama": "Black Mamba",
+    "nama_latin": "Dendroaspis polylepis",
+    "asal": "Afrika Sub-Sahara",
+    "habitat": "Sabana, hutan terbuka, dan daerah berbatu di Afrika",
+    "panjang": "2,5 – 4,3 meter",
+    "kecepatan": "19 km/jam",
+    "jenis_racun": "Neurotoksin",
+    "deskripsi": "Black Mamba dikenal sebagai ular tercepat dan salah satu yang paling mematikan di dunia. Warna tubuhnya abu-abu hingga coklat zaitun dengan bagian dalam mulut berwarna hitam legam. Ular ini mampu menyerang dengan sangat cepat dan racunnya dapat menyebabkan kematian hanya dalam waktu 30 menit hingga 3 jam jika tidak segera ditangani.",
+    "makanan": "Burung dan mamalia kecil",
+    "gambar": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Black_mamba.jpg",
+    "sumber": "https://wahananews.co/pendidikan/mengenal-ular-black-mamba-pembunuh-sadis-dalam-waktu-cepat-AEte2Kv4M6/0"
+  }
+],
+
   {
     "name": "King Cobra",
     "habitat": "Asia Tenggara",
